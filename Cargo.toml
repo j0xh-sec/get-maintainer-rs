@@ -1,0 +1,31 @@
+[package]
+name = "get-maintainer-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Native Linux kernel MAINTAINERS lookup, a drop-in for get_maintainer.pl"
+repository = "https://github.com/j0xh-sec/get-maintainer-rs"
+license = "GPL-2.0-only"
+readme = "README.md"
+keywords = ["linux", "kernel", "maintainers", "get_maintainer", "patch"]
+categories = ["command-line-utilities", "development-tools"]
+include = ["/src/**", "/data/**", "/tests/native.rs", "/Cargo.toml", "/Cargo.lock", "/README.md", "/LICENSE", "/NOTICE", "/upstream.lock"]
+
+[lib]
+name = "get_maintainer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "get-maintainer-rs"
+path = "src/main.rs"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+undocumented_unsafe_blocks = "deny"

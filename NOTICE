@@ -1,0 +1,9 @@
+get-maintainer-rs is an independent Rust port of Linux scripts/get_maintainer.pl.
+It is not affiliated with the Linux kernel project. The Linux commit and file
+identifiers of the reference are recorded in upstream.lock.
+
+Original get_maintainer.pl credits
+(c) 2007, Joe Perches <joe@perches.com>, created from checkpatch.pl
+
+The command-line interface, messages and behavior are adapted from that
+script, which is licensed GPL-2.0. See LICENSE.

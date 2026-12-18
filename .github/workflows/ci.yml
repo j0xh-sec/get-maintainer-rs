@@ -1,0 +1,140 @@
+# SPDX-License-Identifier: GPL-2.0-only
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    # Weekly full-tree and history qualification.
+    - cron: "41 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  # Pushes cancel only older push runs, never a scheduled or manual run.
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+  LINUX_PIN: c562ba94045a68f8f6040d86f37c1a86e956df89
+
+jobs:
+  rust:
+    name: Format, lint, test, package
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install PCRE2
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libpcre2-dev
+      - name: Install Rust
+        run: |
+          rustup toolchain install stable --profile minimal --component rustfmt,clippy
+          rustup default stable
+      - run: cargo fmt --all --check
+      - run: cargo clippy --locked --all-targets -- -D warnings
+      - run: cargo test --locked
+      - run: cargo build --release --locked
+      - name: Verify the published crate builds and installs
+        run: |
+          cargo package --locked
+          version="$(cargo pkgid | sed 's/.*[#@]//')"
+          cargo install --locked --path "target/package/get-maintainer-rs-$version" --root "$RUNNER_TEMP/install"
+          "$RUNNER_TEMP/install/bin/get-maintainer-rs" --version
+
+  msrv:
+    name: Minimum supported Rust
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libpcre2-dev
+      - name: Install Rust 1.88
+        run: rustup toolchain install 1.88 --profile minimal && rustup default 1.88
+      - run: cargo test --locked
+
+  compat:
+    # Perl 5.44.0 matches the development reference, so every case runs.
+    name: Differential comparison (reference Perl 5.44)
+    runs-on: ubuntu-24.04
+    container: perl:5.44.0
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install PCRE2, Python, Git, Mercurial and wget
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends libpcre2-dev pkg-config python3 git mercurial wget ca-certificates curl
+      - name: Install Rust
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain stable
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - run: cargo build --release --locked
+      - name: Record environment
+        run: |
+          rustc --version; perl -v | sed -n 2p
+          perl -MGetopt::Long -MEncode -MPerlIO::encoding -e 'print "Getopt::Long $Getopt::Long::VERSION, Encode $Encode::VERSION, PerlIO::encoding $PerlIO::encoding::VERSION\n"'
+          python3 --version; git --version; hg --version | head -1; pkg-config --modversion libpcre2-8
+      - name: Cache pinned reference files
+        uses: actions/cache@v6
+        with:
+          path: target/linux
+          key: get-maintainer-files-${{ env.LINUX_PIN }}-${{ hashFiles('upstream.lock') }}
+      - name: Fetch pinned reference files
+        run: python3 -B tests/compat/fetch.py --linux target/linux
+      - name: Switch to an ordinary user
+        # Container jobs run as root, which can read mode-000 files, so the
+        # unreadable-input cases would never reach upstream's open errors.
+        run: |
+          useradd --create-home tester
+          chown -R tester: "$GITHUB_WORKSPACE"
+      - name: Differential cases
+        run: su tester -c "python3 -B tests/compat/compare.py --linux target/linux --candidate target/release/get-maintainer-rs --jobs 4 --artifacts target/compat"
+      - name: Every die, warn and print of the reference is reached
+        if: ${{ !cancelled() }}
+        run: su tester -c "python3 -B tests/compat/coverage.py --linux target/linux --jobs 4"
+      - name: Keep failure artifacts
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: compat-failures-perl-5.44
+          path: target/compat
+          retention-days: 14
+
+  tree:
+    name: Full Linux tree and history
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    container: perl:5.44.0
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install PCRE2, Python and Git
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends libpcre2-dev pkg-config python3 git ca-certificates curl
+      - name: Install Rust
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain stable
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - run: cargo build --release --locked
+      - name: Fetch pinned reference files
+        run: python3 -B tests/compat/fetch.py --linux target/linux
+      - name: Clone Linux at the pin without historical file contents
+        run: |
+          git config --global --add safe.directory '*'
+          git clone --filter=blob:none --no-checkout https://github.com/torvalds/linux.git "$RUNNER_TEMP/linux"
+          git -C "$RUNNER_TEMP/linux" -c advice.detachedHead=false checkout "$LINUX_PIN"
+      - name: In-tree comparison (files, sections, JSON, Git history, patches, self-test)
+        run: >-
+          python3 -B tests/compat/tree.py --tree "$RUNNER_TEMP/linux" --references target/linux
+          --candidate target/release/get-maintainer-rs --history tests/compat/linux-history.tsv
+          --files 3000 --git-files 30 --patches 300 --patterns --per-pattern --jobs 4 --timeout 3600 --artifacts target/tree
+      - name: Keep failure artifacts
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: tree-failures
+          path: target/tree
+          retention-days: 14

@@ -1,0 +1,92 @@
+List of maintainers
+===================
+
+Hand-written fixture for differential tests. Section entries:
+
+	M: *Mail* patches to: FullName <address@domain>
+	R: Designated *Reviewer*: FullName <address@domain>
+	L: *Mailing list* that is relevant to this area
+
+Maintainers List
+----------------
+
+DEMO CORE
+M:	Alice Example <alice@example.org>
+R:	Bob Reviewer <bob@example.org>
+L:	demo@lists.example.org
+S:	Maintained
+W:	https://example.org/demo
+B:	https://bugs.example.org/demo
+C:	irc://irc.example.org/demo
+P:	Documentation/process/demo.rst
+Q:	https://patchwork.example.org/project/demo/list/
+T:	git git://git.example.org/demo.git
+F:	drivers/demo/
+F:	include/linux/demo.h
+X:	drivers/demo/excluded/
+K:	\bdemo_magic\b
+
+DEMO DUPLICATE
+M:	Alice Example <alice@example.org>
+M:	Ignored Person <ignored@example.org>
+S:	Maintained
+F:	include/linux/demo.h
+
+DEMO GLOBSTAR
+M:	Heidi Glob <heidi@example.org>
+S:	Maintained
+F:	tools/**/demo.c
+
+DEMO MAILMAP
+M:	Old Name <old@example.org>
+L:	mailmap@lists.example.org
+S:	Maintained
+F:	lib/demo/
+
+DEMO NET DRIVER
+M:	Carol Net <carol@example.org>
+L:	netdev-demo@lists.example.org (moderated for non-subscribers)
+S:	Supported
+F:	drivers/demo/net/
+N:	demo_net
+
+DEMO OBSOLETE
+M:	Erin Old <erin@example.org>
+S:	Obsolete
+F:	drivers/old/
+
+DEMO ODD FIXES
+M:	Dave Odd <dave@example.org>
+L:	odd@lists.example.org (subscribers-only)
+S:	Odd Fixes
+F:	drivers/demo/odd*.c
+
+DEMO ORPHAN
+L:	orphan@lists.example.org
+S:	Orphan
+F:	drivers/orphan/
+
+DEMO TIE ALPHA
+M:	Frank Alpha <frank@example.org>
+L:	tie-alpha@lists.example.org
+S:	Maintained
+F:	drivers/tie/
+
+DEMO TIE BETA
+M:	Grace Beta <grace@example.org>
+L:	tie-beta@lists.example.org
+S:	Maintained
+F:	drivers/tie/
+
+DEMO UTF-8
+M:	Jürgen Müller <juergen@example.org>
+S:	Maintained
+F:	fs/demofs/
+
+THE REST
+M:	Linus Torvalds <torvalds@linux-foundation.org>
+L:	linux-kernel@vger.kernel.org
+S:	Buried alive in reporters
+T:	git git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
+F:	*
+F:	*/

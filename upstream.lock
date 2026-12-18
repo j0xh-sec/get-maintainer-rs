@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/torvalds/linux",
+  "commit": "c562ba94045a68f8f6040d86f37c1a86e956df89",
+  "blobs": {
+    "scripts/get_maintainer.pl": "265245e568c6d3fa5a0ef6fc5e2b301938c8db45",
+    "MAINTAINERS": "38fdab4554c68108289c910b8ba1d336a1d8237a",
+    ".mailmap": "3b79640629dd249f971e6a387d5cf95a762be011",
+    ".get_maintainer.ignore": "a5946cb30cf9ffd8e3e1278a9183ba2b54731fe6"
+  },
+  "version": "0.26"
+}

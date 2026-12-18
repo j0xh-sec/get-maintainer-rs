@@ -1,0 +1,610 @@
+{
+  "version": "0.26",
+  "lines": 2716,
+  "getopt_config": ":config no_auto_abbrev",
+  "options": [
+    {
+      "spec": "email!",
+      "variable": "email",
+      "names": [
+        "email"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "git!",
+      "variable": "email_git",
+      "names": [
+        "git"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "git-all-signature-types!",
+      "variable": "email_git_all_signature_types",
+      "names": [
+        "git-all-signature-types"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "git-blame!",
+      "variable": "email_git_blame",
+      "names": [
+        "git-blame"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "git-blame-signatures!",
+      "variable": "email_git_blame_signatures",
+      "names": [
+        "git-blame-signatures"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "git-fallback!",
+      "variable": "email_git_fallback",
+      "names": [
+        "git-fallback"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "git-chief-penguins!",
+      "variable": "email_git_penguin_chiefs",
+      "names": [
+        "git-chief-penguins"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "git-min-signatures=i",
+      "variable": "email_git_min_signatures",
+      "names": [
+        "git-min-signatures"
+      ],
+      "negatable": false,
+      "value": "integer"
+    },
+    {
+      "spec": "git-max-maintainers=i",
+      "variable": "email_git_max_maintainers",
+      "names": [
+        "git-max-maintainers"
+      ],
+      "negatable": false,
+      "value": "integer"
+    },
+    {
+      "spec": "git-min-percent=i",
+      "variable": "email_git_min_percent",
+      "names": [
+        "git-min-percent"
+      ],
+      "negatable": false,
+      "value": "integer"
+    },
+    {
+      "spec": "git-since=s",
+      "variable": "email_git_since",
+      "names": [
+        "git-since"
+      ],
+      "negatable": false,
+      "value": "string"
+    },
+    {
+      "spec": "hg-since=s",
+      "variable": "email_hg_since",
+      "names": [
+        "hg-since"
+      ],
+      "negatable": false,
+      "value": "string"
+    },
+    {
+      "spec": "i|interactive!",
+      "variable": "interactive",
+      "names": [
+        "i",
+        "interactive"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "remove-duplicates!",
+      "variable": "email_remove_duplicates",
+      "names": [
+        "remove-duplicates"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "mailmap!",
+      "variable": "email_use_mailmap",
+      "names": [
+        "mailmap"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "m!",
+      "variable": "email_maintainer",
+      "names": [
+        "m"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "r!",
+      "variable": "email_reviewer",
+      "names": [
+        "r"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "n!",
+      "variable": "email_usename",
+      "names": [
+        "n"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "l!",
+      "variable": "email_list",
+      "names": [
+        "l"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "fixes!",
+      "variable": "email_fixes",
+      "names": [
+        "fixes"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "moderated!",
+      "variable": "email_moderated_list",
+      "names": [
+        "moderated"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "s!",
+      "variable": "email_subscriber_list",
+      "names": [
+        "s"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "multiline!",
+      "variable": "output_multiline",
+      "names": [
+        "multiline"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "roles!",
+      "variable": "output_roles",
+      "names": [
+        "roles"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "rolestats!",
+      "variable": "output_rolestats",
+      "names": [
+        "rolestats"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "separator=s",
+      "variable": "output_separator",
+      "names": [
+        "separator"
+      ],
+      "negatable": false,
+      "value": "string"
+    },
+    {
+      "spec": "subsystem!",
+      "variable": "subsystem",
+      "names": [
+        "subsystem"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "status!",
+      "variable": "status",
+      "names": [
+        "status"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "substatus!",
+      "variable": "output_substatus",
+      "names": [
+        "substatus"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "scm!",
+      "variable": "scm",
+      "names": [
+        "scm"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "tree!",
+      "variable": "tree",
+      "names": [
+        "tree"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "web!",
+      "variable": "web",
+      "names": [
+        "web"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "bug!",
+      "variable": "bug",
+      "names": [
+        "bug"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "letters=s",
+      "variable": "letters",
+      "names": [
+        "letters"
+      ],
+      "negatable": false,
+      "value": "string"
+    },
+    {
+      "spec": "pattern-depth=i",
+      "variable": "pattern_depth",
+      "names": [
+        "pattern-depth"
+      ],
+      "negatable": false,
+      "value": "integer"
+    },
+    {
+      "spec": "k|keywords!",
+      "variable": "keywords",
+      "names": [
+        "k",
+        "keywords"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "kf|keywords-in-file!",
+      "variable": "keywords_in_file",
+      "names": [
+        "kf",
+        "keywords-in-file"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "sections!",
+      "variable": "sections",
+      "names": [
+        "sections"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "fe|file-emails!",
+      "variable": "email_file_emails",
+      "names": [
+        "fe",
+        "file-emails"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "f|file",
+      "variable": "from_filename",
+      "names": [
+        "f",
+        "file"
+      ],
+      "negatable": false,
+      "value": null
+    },
+    {
+      "spec": "find-maintainer-files",
+      "variable": "find_maintainer_files",
+      "names": [
+        "find-maintainer-files"
+      ],
+      "negatable": false,
+      "value": null
+    },
+    {
+      "spec": "mpath|maintainer-path=s",
+      "variable": "maintainer_path",
+      "names": [
+        "mpath",
+        "maintainer-path"
+      ],
+      "negatable": false,
+      "value": "string"
+    },
+    {
+      "spec": "self-test:s",
+      "variable": "self_test",
+      "names": [
+        "self-test"
+      ],
+      "negatable": false,
+      "value": "optional string"
+    },
+    {
+      "spec": "json!",
+      "variable": "json",
+      "names": [
+        "json"
+      ],
+      "negatable": true,
+      "value": null
+    },
+    {
+      "spec": "v|version",
+      "variable": "version",
+      "names": [
+        "v",
+        "version"
+      ],
+      "negatable": false,
+      "value": null
+    },
+    {
+      "spec": "h|help|usage",
+      "variable": "help",
+      "names": [
+        "h",
+        "help",
+        "usage"
+      ],
+      "negatable": false,
+      "value": null
+    }
+  ],
+  "option_declarations": 46,
+  "option_spellings": [
+    "--bug",
+    "--email",
+    "--fe",
+    "--file",
+    "--file-emails",
+    "--find-maintainer-files",
+    "--fixes",
+    "--git",
+    "--git-all-signature-types",
+    "--git-blame",
+    "--git-blame-signatures",
+    "--git-chief-penguins",
+    "--git-fallback",
+    "--git-max-maintainers",
+    "--git-min-percent",
+    "--git-min-signatures",
+    "--git-since",
+    "--help",
+    "--hg-since",
+    "--interactive",
+    "--json",
+    "--keywords",
+    "--keywords-in-file",
+    "--kf",
+    "--letters",
+    "--mailmap",
+    "--maintainer-path",
+    "--moderated",
+    "--mpath",
+    "--multiline",
+    "--nobug",
+    "--noemail",
+    "--nofe",
+    "--nofile-emails",
+    "--nofixes",
+    "--nogit",
+    "--nogit-all-signature-types",
+    "--nogit-blame",
+    "--nogit-blame-signatures",
+    "--nogit-chief-penguins",
+    "--nogit-fallback",
+    "--noi",
+    "--nointeractive",
+    "--nojson",
+    "--nok",
+    "--nokeywords",
+    "--nokeywords-in-file",
+    "--nokf",
+    "--nol",
+    "--nom",
+    "--nomailmap",
+    "--nomoderated",
+    "--nomultiline",
+    "--non",
+    "--nor",
+    "--noremove-duplicates",
+    "--noroles",
+    "--norolestats",
+    "--nos",
+    "--noscm",
+    "--nosections",
+    "--nostatus",
+    "--nosubstatus",
+    "--nosubsystem",
+    "--notree",
+    "--noweb",
+    "--pattern-depth",
+    "--remove-duplicates",
+    "--roles",
+    "--rolestats",
+    "--scm",
+    "--sections",
+    "--self-test",
+    "--separator",
+    "--status",
+    "--substatus",
+    "--subsystem",
+    "--tree",
+    "--usage",
+    "--version",
+    "--web",
+    "-f",
+    "-h",
+    "-i",
+    "-k",
+    "-l",
+    "-m",
+    "-n",
+    "-r",
+    "-s",
+    "-v"
+  ],
+  "functions": [
+    "read_maintainer_file",
+    "find_is_maintainer_file",
+    "find_ignore_git",
+    "read_all_maintainer_files",
+    "maintainers_in_file",
+    "read_mailmap",
+    "self_test",
+    "ignore_email_address",
+    "range_is_maintained",
+    "range_has_maintainer",
+    "get_maintainers",
+    "file_match_pattern",
+    "usage",
+    "top_of_kernel_tree",
+    "escape_name",
+    "parse_email",
+    "format_email",
+    "find_first_section",
+    "find_starting_index",
+    "find_ending_index",
+    "get_section_name",
+    "section_has_list",
+    "list_is_selected",
+    "get_subsystem_name",
+    "get_maintainer_role",
+    "get_list_role",
+    "add_categories",
+    "email_inuse",
+    "push_email_address",
+    "push_email_addresses",
+    "add_role",
+    "which",
+    "which_conf",
+    "mailmap_email",
+    "mailmap",
+    "merge_by_realname",
+    "git_execute_cmd",
+    "hg_execute_cmd",
+    "extract_formatted_signatures",
+    "vcs_find_signers",
+    "vcs_find_author",
+    "vcs_save_commits",
+    "vcs_blame",
+    "vcs_exists",
+    "vcs_is_git",
+    "vcs_is_hg",
+    "vcs_add_commit_signers",
+    "interactive_get_maintainers",
+    "bool_invert",
+    "deduplicate_email",
+    "save_commits_by_author",
+    "save_commits_by_signer",
+    "vcs_assign",
+    "vcs_file_signoffs",
+    "vcs_file_blame",
+    "vcs_file_exists",
+    "vcs_list_files",
+    "uniq",
+    "sort_and_uniq",
+    "clean_file_emails",
+    "merge_email",
+    "output",
+    "make_rfc822re",
+    "rfc822_strip_comments",
+    "rfc822_valid",
+    "rfc822_validlist"
+  ],
+  "environment": [
+    "HOME",
+    "LOGDIR",
+    "PATH"
+  ],
+  "external_commands": [
+    "git",
+    "hg",
+    "wget"
+  ],
+  "perl_modules": [
+    "Getopt::Long",
+    "Cwd",
+    "File::Find",
+    "File::Spec::Functions",
+    "JSON::PP"
+  ],
+  "usage": "usage: $P [options] patchfile\n       $P [options] -f file|directory\nversion: 0.26\n\nMAINTAINER field selection options:\n  --email => print email address(es) if any\n    --git => include recent git *-by: signers\n    --git-all-signature-types => include signers regardless of signature type\n        or use only (Signed-off-by:|Reviewed-by:|Acked-by:) signers (default: 0)\n    --git-fallback => use git when no exact MAINTAINERS pattern (default: 1)\n    --git-chief-penguins => include (Linus Torvalds)\n    --git-min-signatures => number of signatures required (default: 1)\n    --git-max-maintainers => maximum maintainers to add (default: 5)\n    --git-min-percent => minimum percentage of commits required (default: 5)\n    --git-blame => use git blame to find modified commits for patch or file\n    --git-blame-signatures => when used with --git-blame, also include all commit signers\n    --git-since => git history to use (default: 1-year-ago)\n    --hg-since => hg history to use (default: -365)\n    --interactive => display a menu (mostly useful if used with the --git option)\n    --m => include maintainer(s) if any\n    --r => include reviewer(s) if any\n    --n => include name 'Full Name <addr@domain.tld>'\n    --l => include list(s) if any\n    --moderated => include moderated lists(s) if any (default: true)\n    --s => include subscriber only list(s) if any (default: false)\n    --remove-duplicates => minimize duplicate email names/addresses\n    --roles => show roles (role:subsystem, git-signer, list, etc...)\n    --rolestats => show roles and statistics (commits/total_commits, %)\n    --substatus => show subsystem status if not Maintained (default: match --roles when output is tty)\"\n    --file-emails => add email addresses found in -f file (default: 0 (off))\n    --fixes => for patches, add signatures of commits with 'Fixes: <commit>' (default: 1 (on))\n  --scm => print SCM tree(s) if any\n  --status => print status if any\n  --subsystem => print subsystem name if any\n  --web => print website(s) if any\n  --bug => print bug reporting info if any\n\nOutput type options:\n  --separator [, ] => separator for multiple entries on 1 line\n    using --separator also sets --nomultiline if --separator is not [, ]\n  --multiline => print 1 entry per line\n  --json => output results as JSON\n\nOther options:\n  --pattern-depth => Number of pattern directory traversals (default: 0 (all))\n  --keywords => scan patch for keywords (default: 1)\n  --keywords-in-file => scan file for keywords (default: 0)\n  --sections => print all of the subsystem sections with pattern matches\n  --letters => print all matching 'letter' types from all matching sections\n  --mailmap => use .mailmap file (default: 1)\n  --no-tree => run without a kernel tree\n  --self-test => show potential issues with MAINTAINERS file content\n  --version => show version\n  --help => show this help information\n\nDefault options:\n  [--email --tree --nogit --git-fallback --m --r --n --l --multiline\n   --pattern-depth=0 --remove-duplicates --rolestats --keywords]\n\nNotes:\n  Using \"-f directory\" may give unexpected results:\n      Used with \"--git\", git signators for _all_ files in and below\n          directory are examined as git recurses directories.\n          Any specified X: (exclude) pattern matches are _not_ ignored.\n      Used with \"--nogit\", directory is used as a pattern match,\n          no individual file within the directory or subdirectory\n          is matched.\n      Used with \"--git-blame\", does not iterate all files in directory\n  Using \"--git-blame\" is slow and may add old committers and authors\n      that are no longer active maintainers to the output.\n  Using \"--roles\" or \"--rolestats\" with git send-email --cc-cmd or any\n      other automated tools that expect only [\"name\"] <email address>\n      may not work because of additional output after <email address>.\n  Using \"--rolestats\" and \"--git-blame\" shows the #/total=% commits,\n      not the percentage of the entire file authored.  # of commits is\n      not a good measure of amount of code authored.  1 major commit may\n      contain a thousand lines, 5 trivial commits may modify a single line.\n  If git is not installed, but mercurial (hg) is installed and an .hg\n      repository exists, the following options apply to mercurial:\n          --git,\n          --git-min-signatures, --git-max-maintainers, --git-min-percent, and\n          --git-blame\n      Use --hg-since not --git-since to control date selection\n  File \".get_maintainer.conf\", if it exists in the linux kernel source root\n      directory, can change whatever get_maintainer defaults are desired.\n      Entries in this file can be any command line argument.\n      This file is prepended to any additional command line arguments.\n      Multiple lines and # comments are allowed.\n  Most options have both positive and negative forms.\n      The negative forms for --<foo> are --no<foo> and --no-<foo>.\n\n"
+}

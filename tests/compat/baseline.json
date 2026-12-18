@@ -1,0 +1,5715 @@
+{
+  "pin": "c562ba94045a68f8f6040d86f37c1a86e956df89",
+  "seeds": 16,
+  "cases": {
+    "help": {
+      "exit": 0,
+      "stdout_sha256": "9c43aa900a5d33b72e32c8021c626da6c0bb6eaa2afe9c146ac3200ac1a21946",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--help"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "usage-alias": {
+      "exit": 0,
+      "stdout_sha256": "9c43aa900a5d33b72e32c8021c626da6c0bb6eaa2afe9c146ac3200ac1a21946",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--usage"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "version": {
+      "exit": 0,
+      "stdout_sha256": "155914e44994e832a796d34efeba4fd7cd0f35b1e0ea2e46e696da8f02ea78d8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--version"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "version-short": {
+      "exit": 0,
+      "stdout_sha256": "155914e44994e832a796d34efeba4fd7cd0f35b1e0ea2e46e696da8f02ea78d8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-v"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "unknown-option": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "6bde18918781507ce00f0c6904d678543a159528108098e5103136e6420b2cec",
+      "changed": {},
+      "argv": [
+        "--bogus",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "no-auto-abbrev": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ac2a882ebbe0cd586d055d3aed4e1a6807352d67ec543b4f1ca97199b12926e8",
+      "changed": {},
+      "argv": [
+        "--versio"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negated-value-option": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nojson",
+        "--noweb",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "integer-invalid": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "1248c5d5bc03566b98798645afd17d5afbfefe6cf81345f4b1f218a28ac86a2d",
+      "changed": {},
+      "argv": [
+        "--pattern-depth=x",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-mixed": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "8b1b806f5b625b4971087d71e4cf7113c997b290208d632e311bad4eb2659f74",
+      "changed": {},
+      "argv": [
+        "--self-test",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "no-email-selection": {
+      "exit": 25,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d180c27a8e93350fd82e127011732f0d402c540d80e36f1138b3be956ba7bb4c",
+      "changed": {},
+      "argv": [
+        "--nom",
+        "--nor",
+        "--nol",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "no-output-selection": {
+      "exit": 25,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "54b0b961000f5262f39f22e2cf7e5093e58339280498c104dd4facd850932a15",
+      "changed": {},
+      "argv": [
+        "--noemail",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "not-kernel-tree": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "51c391b48d6bb398a1c1bef87455eca1837e21bb6126960dcd541b7b18fa047d",
+      "changed": {},
+      "argv": [
+        "-f",
+        "x.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "no-tree-flag": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-tree",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "missing-maintainers-tree": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "51c391b48d6bb398a1c1bef87455eca1837e21bb6126960dcd541b7b18fa047d",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "missing-maintainers-no-tree": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "82adbc57d73023fe5940ac37d0db4ab6ce74a244857de3da1d2b25497c7d95fc",
+      "changed": {},
+      "argv": [
+        "--no-tree",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-not-found": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c28810f754205a010680a1fb223300ec11fcad5816195adb0a6d7841735c42fc",
+      "changed": {},
+      "argv": [
+        "-f",
+        "missing.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "directory-argument": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "dash-argument": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "52dcd6548d69673fa4c696196e2a695eaa22a177c27cf19be2e094ba405c428c",
+      "changed": {},
+      "argv": [
+        "-"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-core": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-excluded": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/excluded/skip.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-net-supported": {
+      "exit": 0,
+      "stdout_sha256": "8ef56b4915413e0ef30f044d00b0e7404c01e3186018fcabdff595733181c6c6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/net/eth.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-name-regex": {
+      "exit": 0,
+      "stdout_sha256": "df75ade20d553a17fd22d3b7d7222e6d5304fe07a09f849f1660f900b9d4f0be",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/other/demo_net_phy.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-glob": {
+      "exit": 0,
+      "stdout_sha256": "7e242e7f1b938db7a2d65bee29b38129188fe36fbe8bc9782cecf004953aeb1d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/odd1.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-orphan": {
+      "exit": 0,
+      "stdout_sha256": "934a75e61528216443560c0e688bcbcfba3d8009bdc63fbe23c158270029e72b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/orphan/o.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-obsolete": {
+      "exit": 0,
+      "stdout_sha256": "7b3fe1087c964dc27048172191372dd42911cd593455bacd3504bc2edcf2b78d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/old/legacy.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-equal-depth": {
+      "exit": 0,
+      "stdout_sha256": "165462b8681fce64347e4bad647cd1fbee396858381cd784e9d5cd2a944b0d25",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/tie/t.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "file-globstar": {
+      "exit": 0,
+      "stdout_sha256": "f9daf62919e8e83296346e6d9ad00d6f534bc8d17d13eacc6fdc01b2aa2119eb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "tools/a/b/demo.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-the-rest": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "kernel/nomatch.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-utf8-name": {
+      "exit": 0,
+      "stdout_sha256": "d784b26952d3b32046158615b4ae84b7dbd37eb750914ce462350e387fd38311",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "fs/demofs/super.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-mailmap": {
+      "exit": 0,
+      "stdout_sha256": "dd1ae8ed76b26e5ebef74d9cd793f34dc1925e24f27a5c0daa1a1f1bf3bfe5b5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "lib/demo/m.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-nomailmap": {
+      "exit": 0,
+      "stdout_sha256": "f537cb685eebab27ea7c8e25764fc8785084abfcf9499451edc91ce9d4c41756",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nomailmap",
+        "-f",
+        "lib/demo/m.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-duplicates": {
+      "exit": 0,
+      "stdout_sha256": "4c89a0f34fca4ece17d2af00d905becd8b272e632b5f4ce5d56ae0fc523d4beb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "include/linux/demo.h"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "no-remove-duplicates": {
+      "exit": 0,
+      "stdout_sha256": "4c89a0f34fca4ece17d2af00d905becd8b272e632b5f4ce5d56ae0fc523d4beb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-remove-duplicates",
+        "-f",
+        "include/linux/demo.h"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "ignore-list-absent": {
+      "exit": 0,
+      "stdout_sha256": "4c89a0f34fca4ece17d2af00d905becd8b272e632b5f4ce5d56ae0fc523d4beb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "include/linux/demo.h"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "multiple-files": {
+      "exit": 0,
+      "stdout_sha256": "b9aab6015db9e85d7feab0c2e07d94d9c478b862ef9b5200de853ada9fc45252",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c",
+        "fs/demofs/super.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "absolute-path": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "./drivers/demo/../demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "roles": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--roles",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "norolestats": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--norolestats",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "separator": {
+      "exit": 0,
+      "stdout_sha256": "a75735501c8996ebac5f051d15879599a5f5bbabc4effb25c15777a52209abeb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--separator",
+        " ; ",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "nomultiline": {
+      "exit": 0,
+      "stdout_sha256": "af6060752383994f3de87ba65810e60a78c360ba22df65fafc426d641ddf774d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nomultiline",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "no-names": {
+      "exit": 0,
+      "stdout_sha256": "dc8aa3cd28ec66dbff7a4988adbe3a462fd551c3d1968912d6bd6e37e3143600",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--non",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "maintainers-only": {
+      "exit": 0,
+      "stdout_sha256": "2970c3d6686178ad59fda3158585bbcf5f59226275462a1c4d2327c8933928e3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nor",
+        "--nol",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "reviewers-only": {
+      "exit": 0,
+      "stdout_sha256": "5f8cf3d5e2780afcf400455aaf4e9717184e0def708cd2df77e87ada74182383",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nom",
+        "--nol",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "subscriber-lists": {
+      "exit": 0,
+      "stdout_sha256": "6ea7353c6261403ceb5b6574e88836599489758aee44f9a70bb5ce34dc3c407d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-s",
+        "-f",
+        "drivers/demo/odd1.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "nomoderated": {
+      "exit": 0,
+      "stdout_sha256": "814a29c701ce51a56ef2183a4d30d4125670122a6ffba6b5482b23faaba3e188",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nomoderated",
+        "-f",
+        "drivers/demo/net/eth.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "all-categories": {
+      "exit": 0,
+      "stdout_sha256": "24999d2804cd9b9f6205e4a082854df21d7f82699284551ed4a60f113bc33c73",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--scm",
+        "--web",
+        "--bug",
+        "--status",
+        "--subsystem",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "substatus": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--substatus",
+        "--roles",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "sections": {
+      "exit": 0,
+      "stdout_sha256": "32c45197fe56c74d32bd9c59ed07e3fd295ba1d7f7ecdbb423b756d254a1c383",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--sections",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "letters": {
+      "exit": 0,
+      "stdout_sha256": "3be6d4cfcdfbae89a643d3c2df3a9a2e32ef1fb109fd02636fd5e82a69aca5ab",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--letters=MRF",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "pattern-depth": {
+      "exit": 0,
+      "stdout_sha256": "df75ade20d553a17fd22d3b7d7222e6d5304fe07a09f849f1660f900b9d4f0be",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--pattern-depth=1",
+        "-f",
+        "drivers/demo/net/eth.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "keywords-in-file": {
+      "exit": 0,
+      "stdout_sha256": "5bdb09446c8fa01d424db26d22d9bc5c7426aab403df89ed2bdcd57f26d7e94b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "kernel/nomatch.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "file-emails": {
+      "exit": 0,
+      "stdout_sha256": "a77f727073a32d79499729a403949b2d411b73e0a932d466e5f29fedd0c2e343",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--fe",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "json": {
+      "exit": 0,
+      "stdout_sha256": "d7215f1d9ca76b973cda69ce61cccb97dbdaf72fa4b76a749e117b5c86ba27b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--json",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "json-all": {
+      "exit": 0,
+      "stdout_sha256": "ce52a8895e793560705cffed08a484329352524db871b5039358e6f0df294969",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--json",
+        "--roles",
+        "--scm",
+        "--status",
+        "--subsystem",
+        "--web",
+        "--bug",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "json-utf8-name": {
+      "exit": 0,
+      "stdout_sha256": "e5b553f3b2ff6240fef0a2e88ba3c8c96aa49f1618869e9fd8b01534cd620883",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--json",
+        "-f",
+        "fs/demofs/super.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-stdin": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-file": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "core.patch"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-nofixes": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nofixes"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-keyword": {
+      "exit": 0,
+      "stdout_sha256": "5bdb09446c8fa01d424db26d22d9bc5c7426aab403df89ed2bdcd57f26d7e94b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-keyword-partial": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-nokeywords": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nok"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-multi": {
+      "exit": 0,
+      "stdout_sha256": "74d64a78b3935afbf579ba8d7b8c7c96077db72cdae6a1a3a393ea5ee42692fc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "patch-rename-mode": {
+      "exit": 0,
+      "stdout_sha256": "bdc61cf6413b21bea4289db063fb6ca18f4b2863821bc43e5a70d7ae714068fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "patch-invalid-utf8": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "5b6299f0592b83b37457cbe3dec0274f60f461b3e15f9a45e27cf37768e54661",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "not-a-patch": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "220a6ea6c7e68656e98a18828533df3bf76ba6195bc6d536646bb185433e6c84",
+      "changed": {},
+      "argv": [
+        "notes.txt"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "conf-cwd": {
+      "exit": 0,
+      "stdout_sha256": "70d09227dae7d67bf3f72eb5703f61f4ca38ab8384770d863f12e55ec4870f73",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "conf-home": {
+      "exit": 0,
+      "stdout_sha256": "a7ab192f4e90077b54fa9082dec3fe841b7282199dd1bec97d865057ac704e01",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "conf-scripts": {
+      "exit": 0,
+      "stdout_sha256": "d7215f1d9ca76b973cda69ce61cccb97dbdaf72fa4b76a749e117b5c86ba27b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "conf-invalid": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "be3ab4bba242164e06fe4e0b81c8d02f8b3690ae93528cb193eecf38572b5f36",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "home-unset": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ab67a64864bd01ae9f60d7f284b113379117aee1fb06945303f2eb4dd7586093",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "path-unset": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "1d441fa7c5b9a5340fbc037e897910b4e42a13bfdb1919c9b66ddd687e8bb3a7",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "mpath-directory": {
+      "exit": 0,
+      "stdout_sha256": "6061967cae37f20e1b3bd6ef3c1f3460b1f81805c060ac605a10d09e19561b5b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--mpath",
+        "maint",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "mpath-file": {
+      "exit": 0,
+      "stdout_sha256": "e2ecb55a83fcd527fcf3e5f3de7350ea80feabd85ba831a2f241934b64fd8efd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--mpath",
+        "alt/MAINTAINERS",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "mpath-missing": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "1116724f0b1b29d195580110450ec2497386243bd92e6269f9c216569fc58451",
+      "changed": {},
+      "argv": [
+        "--mpath",
+        "absent",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "mpath-tilde": {
+      "exit": 0,
+      "stdout_sha256": "c4c2cadf186ecf3f7945250a61cc9da28f59ab9eceade02c9a7ff55848b5b941",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--mpath",
+        "~/M",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "find-maintainer-files": {
+      "exit": 0,
+      "stdout_sha256": "951e1177e02528f0248301d513e47e254f711d06a79ea33ec845037a97efe3e6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--find-maintainer-files",
+        "--mpath",
+        ".",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "git-signers": {
+      "exit": 0,
+      "stdout_sha256": "6a57917d523a9aa32392695b424733a2cf686a10d9b52489a8c6d95e18ba0f40",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "git-fallback": {
+      "exit": 0,
+      "stdout_sha256": "9f3c5e2cdb7bd1833c2279de1e44d9352b28cf47dcc2b90111abdfb0a776292e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/orphan/o.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "git-nofallback": {
+      "exit": 0,
+      "stdout_sha256": "934a75e61528216443560c0e688bcbcfba3d8009bdc63fbe23c158270029e72b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nogit-fallback",
+        "-f",
+        "drivers/orphan/o.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-min-signatures": {
+      "exit": 0,
+      "stdout_sha256": "0277ec3b54196a60289e05895fdc576bf511bd8af224b09cfef4bb297f940e6a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--git-min-signatures=2",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-max-maintainers": {
+      "exit": 0,
+      "stdout_sha256": "4dd1ed56ee7c9154be7c84b0b6299189975b35d8ef6757091db4b3123018c6c9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--git-max-maintainers=1",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 8,
+      "seed_sensitive": true
+    },
+    "git-min-percent": {
+      "exit": 0,
+      "stdout_sha256": "3c50d45b650d4ed7d6198e9ccfa975103534e2a1c57359dbff89015c3d161864",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--git-min-percent=60",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-all-signature-types": {
+      "exit": 0,
+      "stdout_sha256": "83b180461f6adf2e065e136131ce9f6a31a9851c02b1c83456180a100a4e419d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--git-all-signature-types",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 6,
+      "seed_sensitive": true
+    },
+    "git-chief-penguins": {
+      "exit": 0,
+      "stdout_sha256": "1a0c06c1575d644234ed4579044fe7846dc730cc3fca995b25957a44afc56129",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--git-chief-penguins",
+        "-f",
+        "drivers/orphan/o.c"
+      ],
+      "seed_variants": 6,
+      "seed_sensitive": true
+    },
+    "git-since": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--git-since=1-hour-ago",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-norolestats": {
+      "exit": 0,
+      "stdout_sha256": "b8e0d8be630ceb3f0e86aed6d56ce7624962476fd62511da34cdf9e91bccaf5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--norolestats",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "git-blame": {
+      "exit": 0,
+      "stdout_sha256": "497d4d65ec06c51e11491b2d93c4f363919368b4a076b1214540244bd1b478ec",
+      "stderr_sha256": "6429b1f4b3dd466b52dfe57229361702a1d208aa5596ed6a79517e4e0513b01f",
+      "changed": {},
+      "argv": [
+        "--git-blame",
+        "blame.patch"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-no-signers": {
+      "exit": 0,
+      "stdout_sha256": "10491ea3e7db616b2738c3f2d9932473c1f21e2b7468a78c2508310d7e8869c6",
+      "stderr_sha256": "6429b1f4b3dd466b52dfe57229361702a1d208aa5596ed6a79517e4e0513b01f",
+      "changed": {},
+      "argv": [
+        "-f",
+        "unsigned.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-untracked-file": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "238caa54a446cffa9febb0c6cec0e5108dd0dfff812dc3336c2a7e52029e3e27",
+      "changed": {},
+      "argv": [
+        "-f",
+        "untracked.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-tracked-without-f": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-sections": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=sections"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-patterns": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=patterns"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-broken-sections": {
+      "exit": 0,
+      "stdout_sha256": "55235262b23276873372dc1b4311a3f5a6e9129fafaf7d5dff4f62c5ec6259d7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=sections"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-broken-patterns": {
+      "exit": 0,
+      "stdout_sha256": "1869ab070a43c95d9aac13afd51294a727740eec4f943c36511ef4d67b99ba9b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=patterns"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-no-arguments": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7d1c59d2d5e39e505d05ad3b96cf0e9edb0c31c730e8335495e635cc7c8c86a1",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-in-file": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-in-no-email-option": {
+      "exit": 25,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d180c27a8e93350fd82e127011732f0d402c540d80e36f1138b3be956ba7bb4c",
+      "changed": {},
+      "argv": [
+        "--nom",
+        "--nor",
+        "--nol",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-in-missing-option": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "54b0b961000f5262f39f22e2cf7e5093e58339280498c104dd4facd850932a15",
+      "changed": {},
+      "argv": [
+        "--noemail",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-out-substatus": {
+      "exit": 0,
+      "stdout_sha256": "b28021522edd36a3dad91346a97055abb11e204b440b840d583f393e81e1dd0a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/odd1.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-out-nosubstatus": {
+      "exit": 0,
+      "stdout_sha256": "d4ecc96c99978dcbdfaa210ef4b0b45360e39ed4e68512faef807b962fcfe3cc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nosubstatus",
+        "-f",
+        "drivers/demo/odd1.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-out-norolestats": {
+      "exit": 0,
+      "stdout_sha256": "9701798a90c553c0c177ea8072692e414070392dac41bd8faa934a5a94b750a7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--norolestats",
+        "-f",
+        "drivers/demo/odd1.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-both-json": {
+      "exit": 0,
+      "stdout_sha256": "f08d2f2da4e7607da71c71ee0ff5b2a62da10b2155efee0b2e3fff62248f481c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--json",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "tty-both-not-tree": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "51c391b48d6bb398a1c1bef87455eca1837e21bb6126960dcd541b7b18fa047d",
+      "changed": {},
+      "argv": [
+        "-f",
+        "x.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-approve": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "ecca4c085a5fa461a5f55f7e4f728b6fb400a27641297360bbfa9ae827d08467",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-toggle": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7a4a74ab22b6009e486ccecd311843003720d081e2e93c92c67618b3bdd785f3",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-invalid": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "7bea25f1cb9e02f6181e5ae9cff4646a279c1434db9d2475fd0ca53778e58701",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-options": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "165e20e51f4c98df21960f6185729c1572c37b7674dda7c05e662a8947985d0e",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-help": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "ab1a2ff49ad3847520cb44c305dabd891cf5df3901464549e1df49ca19dc4b15",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-list-toggles": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "cbb486548081e419065a10b2dd620bf4c7ffd725d13c90d93af0ae2c506821f7",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-git": {
+      "exit": 0,
+      "stdout_sha256": "1a5484b1e652df79ea574eed054bbf3908812298be297bbc46a234b22356d1c4",
+      "stderr_sha256": "27d1b611324d75566967c15319f47559e8f06dfc7cc20f73a06357631e659204",
+      "changed": {},
+      "argv": [
+        "-i",
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "interactive-knobs": {
+      "exit": 0,
+      "stdout_sha256": "9ba127a8dd29cae218356f60d3ebc55af5290c0ba45519eb6436fbd90db8c174",
+      "stderr_sha256": "aa8c770e09e882c6ab386c0ebb2051dafd3acfb4555fb1d402121bcb99d86672",
+      "changed": {},
+      "argv": [
+        "-i",
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "interactive-mailmap": {
+      "exit": 0,
+      "stdout_sha256": "0630d96374710c3621c2e68b72d5d6c16e644b88e119d952c557e1d48c8464d4",
+      "stderr_sha256": "3ecf496ebc1bbef74bf51c161f75602d5921b4094e809ab1a1c7423f90d71189",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "lib/demo/m.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-toggles-rerun": {
+      "exit": 0,
+      "stdout_sha256": "736dda9857d5edbb2b1e418f9d3f4fa93df802746eaabdbfee517df37fc2565c",
+      "stderr_sha256": "5c465629b034f0ada609a773f26bd66c74d1209482a60b327e45f6422d8a353d",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-utf8-line2": {
+      "exit": 0,
+      "stdout_sha256": "bd36f87df8ad3b7536a15f2e5b47a4f612cb0d0a201ebebc6f9ae94c11ea89dd",
+      "stderr_sha256": "ca9dafc553f4b606857147fb0af79c3124581e3027ae50fa49090ca1a24d88f6",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-utf8-later": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "2908352e7231dd80e3786b7feeec1438d1b452bb6d22d64d503c57682eab9416",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-eof-after-lines": {
+      "exit": "killed",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7ede5485f36e14ecfec14d3ec22840117a7de10cca518ba002fe91c29f818926",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-eof-empty": {
+      "exit": "killed",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "758d3031090d6138eb1436c7f2ceeada6e7d93d5fdb7fb2bb66e2d4a9651e36b",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-eof-partial": {
+      "exit": "killed",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "b2f0a75420657c19c6ba4fad663921d0a8a7170e60b6301ed691199b7aa664dd",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "interactive-blame": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "5503f762078dd6589cbc8f4201300fcb96769a87ab3d12eaed2e8a0b074c95a6",
+      "changed": {},
+      "argv": [
+        "-i",
+        "--git-blame",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-caseless-long": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--ROLES",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-caseless-short": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-F",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-single-dash-long": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-roles",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-plus-prefix": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "+roles",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-no-dash-negation": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-roles",
+        "--norolestats",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-double-dash": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "--",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-after-file": {
+      "exit": 0,
+      "stdout_sha256": "d7215f1d9ca76b973cda69ce61cccb97dbdaf72fa4b76a749e117b5c86ba27b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c",
+        "--json"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-separator-dashed": {
+      "exit": 0,
+      "stdout_sha256": "3216edd59994d8cbcabc2121512ba96f321e0039e5498bc2215c97e790fe8487",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--separator",
+        "--json",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-separator-doubledash": {
+      "exit": 0,
+      "stdout_sha256": "ebbb606e23dfa001a908cc893d16be79f922b874ecdd5efe4f4b44fb66f374b1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c",
+        "--separator",
+        "--"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-separator-missing": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "b0df6e83fb028f396b2205804a1a3514d39d4921fd9ad8f351c5bc4b5bb23be7",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c",
+        "--separator"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-int-space": {
+      "exit": 0,
+      "stdout_sha256": "df75ade20d553a17fd22d3b7d7222e6d5304fe07a09f849f1660f900b9d4f0be",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--pattern-depth",
+        "1",
+        "-f",
+        "drivers/demo/net/eth.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-int-plus": {
+      "exit": 0,
+      "stdout_sha256": "df75ade20d553a17fd22d3b7d7222e6d5304fe07a09f849f1660f900b9d4f0be",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--pattern-depth=+1",
+        "-f",
+        "drivers/demo/net/eth.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-int-negative": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--pattern-depth=-1",
+        "-f",
+        "drivers/demo/net/eth.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-int-next-invalid": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "1248c5d5bc03566b98798645afd17d5afbfefe6cf81345f4b1f218a28ac86a2d",
+      "changed": {},
+      "argv": [
+        "--pattern-depth",
+        "x",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-int-empty": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "76d3846af83a5cf00341becf8297694809fcda705708b052c12a73d5655ea2c1",
+      "changed": {},
+      "argv": [
+        "--pattern-depth=",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-bool-with-value": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ea6eefdda0a41037bb80118a69e1a44b8ca3b1da093f4e09da6b307c9ffb194f",
+      "changed": {},
+      "argv": [
+        "--roles=1",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-alias-with-value": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c33868b14855e68de026412e93ac6981d6bf31093956210dda9d098ca439f296",
+      "changed": {},
+      "argv": [
+        "--KF=1",
+        "--noRoles=1",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-unknown-cases": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5006e9c34dd3692e71e582377c86e6e0e45c464dc9637b1cf46c41ef460601e7",
+      "changed": {},
+      "argv": [
+        "--BoGuS",
+        "--no-bogus",
+        "--nof",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-letters-empty": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "df776c8ed2acc31eb7bea8317298b100e859511db8166f18f6340667c8fdb529",
+      "changed": {},
+      "argv": [
+        "--letters=",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-version-and-help": {
+      "exit": 0,
+      "stdout_sha256": "9c43aa900a5d33b72e32c8021c626da6c0bb6eaa2afe9c146ac3200ac1a21946",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--version",
+        "--help"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-help-values": {
+      "exit": 0,
+      "stdout_sha256": "1a11b724435cac5b0cbb76439c23dba5d64be2f3fe7ad364046f262fe88f64ea",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-min-signatures=+3",
+        "--git-since=2-years-ago",
+        "--nok",
+        "--help"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-empty-argument": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d0cd1fb786a4795f311dc0e38afa643eba30e5719dfc86d82479c72ec3b22350",
+      "changed": {},
+      "argv": [
+        "-f",
+        ""
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-git-without-vcs": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "22c1611c19ee798c76a9d87966df1ff9417528de4259ca6168737da5904d0e3b",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "opt-hg-since": {
+      "exit": 0,
+      "stdout_sha256": "6a57917d523a9aa32392695b424733a2cf686a10d9b52489a8c6d95e18ba0f40",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--hg-since=-30",
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "input-patch-missing": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "114718fa99e53372e7fd3fc80afa9e99ec4c936bbb174bebad5d33ccca75d075",
+      "changed": {},
+      "argv": [
+        "missing.patch"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-patch-directory": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "5b1714be29b35c00c56aef238230434a94e7c311fd24a9f1a71d95582f1881df",
+      "changed": {},
+      "argv": [
+        "drivers/demo"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-mpath-empty-dir": {
+      "exit": 25,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c65c456414fe0d1072ac7c6e3fe3ace6969780c15fd5233617b1cfff7ab06965",
+      "changed": {},
+      "argv": [
+        "--mpath",
+        "emptydir",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-dotdot": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/../demo/net/eth.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-slashes": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        ".//drivers//demo/./core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-trailing-dot": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/."
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-dir-dotdot": {
+      "exit": 0,
+      "stdout_sha256": "8ef56b4915413e0ef30f044d00b0e7404c01e3186018fcabdff595733181c6c6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/net/.."
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-dot-only": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "."
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-dot-slash": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "./"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-leading-dotdot": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "26611237648ed9ba156ac9ca30cdabfd62d7ab9a332b466bf34c1c1137c8593e",
+      "changed": {},
+      "argv": [
+        "-f",
+        "../x.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-double-slash-abs": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "//etc//hostname"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-root-dotdot": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "/../etc/hostname"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-dir-no-slash": {
+      "exit": 0,
+      "stdout_sha256": "32c45197fe56c74d32bd9c59ed07e3fd295ba1d7f7ecdbb423b756d254a1c383",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--sections",
+        "-f",
+        "drivers/demo"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-file-slash": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c/"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-absolute": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "{cwd}/drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-absolute-dir": {
+      "exit": 0,
+      "stdout_sha256": "32c45197fe56c74d32bd9c59ed07e3fd295ba1d7f7ecdbb423b756d254a1c383",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--sections",
+        "-f",
+        "{cwd}/drivers/demo"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-absolute-patch": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "{cwd}/p.patch"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-absolute-dotdot": {
+      "exit": 0,
+      "stdout_sha256": "cd2c5bf252a3c9eafdc1b7647a5894971125142a31e56e540373d03a631f2842",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "{cwd}/drivers/../drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-two-patches": {
+      "exit": 0,
+      "stdout_sha256": "37b78d7d92007d6e607ca18804a6b6755e90d3a904d5e5eb51e17da05e74481d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "a.patch",
+        "b.patch"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "input-patch-and-file": {
+      "exit": 0,
+      "stdout_sha256": "b0e50496fcec907a9bc24ec5cb095731edee8d833a8d6ef31be0a7d555c50299",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c",
+        "lib/demo/m.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-yaml-emails": {
+      "exit": 0,
+      "stdout_sha256": "95945ef65d23d7793d20c9d186295a6425ab6f3e1997df62461bc936d56cf2cd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "Documentation/devicetree/bindings/demo.yaml"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-file-emails-names": {
+      "exit": 0,
+      "stdout_sha256": "1ffb97045ba2d45920d3020209287f967dc678375fcad741585083a7df7333de",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--fe",
+        "-f",
+        "kernel/emails.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "input-find-nested": {
+      "exit": 0,
+      "stdout_sha256": "0c89231d0b0c25e6779b72ff8082f000434d6fa41b1060fe641adee4c4e765b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--find-maintainer-files",
+        "--mpath",
+        "nest",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-first-chunk": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "da40b90ee3f11c817b4021cc7249055f9df6cc6dc21281e533647e1dd7cd6f4f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-later-chunk": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "99432dfdc23f07d174541f91f98d1143228814118082a86d0064468391f7d254",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-tokens": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "b84026d24f4a9623575c914622b7fa30737ddf5a2462d6bbb1af337efc126b0f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-truncated-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-in-file-keywords": {
+      "exit": 0,
+      "stdout_sha256": "5bdb09446c8fa01d424db26d22d9bc5c7426aab403df89ed2bdcd57f26d7e94b",
+      "stderr_sha256": "c6df15b93458080406861dfe9c6df30e6f94c2b8de37055eb3ac9008a4b2dbef",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "kernel/bad.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "6b8b1a6c4f0b4de6c8dec479b541a7c8d345450dc72ac786de1f4389bf41a5d3",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "6b8b1a6c4f0b4de6c8dec479b541a7c8d345450dc72ac786de1f4389bf41a5d3",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "6b8b1a6c4f0b4de6c8dec479b541a7c8d345450dc72ac786de1f4389bf41a5d3",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "997f17719245bd44ffdcf247e05db54eeb4ad7f6ac03984c61cd4cb2232433fe",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c1bf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4083a8e4439ffacc533cd5c2a56122512bc380b2363eb3b6adea676a1557bbd3",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c1bf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4083a8e4439ffacc533cd5c2a56122512bc380b2363eb3b6adea676a1557bbd3",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c1bf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4083a8e4439ffacc533cd5c2a56122512bc380b2363eb3b6adea676a1557bbd3",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c1bf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "eec3a6e0eb4eaa190d78aa622a5f3e2efce288cb1c39baeb21fb4b6de67927e9",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c2-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "06069b763cff3d1d1d37d6448c6414a86b03aeef85dae3404c0195f3b72f62fd",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c2-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c2-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "06069b763cff3d1d1d37d6448c6414a86b03aeef85dae3404c0195f3b72f62fd",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c2-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "29c0777834ebfd7d9a8112e3879830b312624365381bc84a1759109a0e9cabed",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c241-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "06069b763cff3d1d1d37d6448c6414a86b03aeef85dae3404c0195f3b72f62fd",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c241-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "06069b763cff3d1d1d37d6448c6414a86b03aeef85dae3404c0195f3b72f62fd",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c241-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "06069b763cff3d1d1d37d6448c6414a86b03aeef85dae3404c0195f3b72f62fd",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-c241-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "29c0777834ebfd7d9a8112e3879830b312624365381bc84a1759109a0e9cabed",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e08080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "f4b9b28f64209cb700624c0c97d8c7e92fd23932ce30b2d448c2ebbb83b8a86b",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e08080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "f4b9b28f64209cb700624c0c97d8c7e92fd23932ce30b2d448c2ebbb83b8a86b",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e08080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "2915cee21b8bae291f6544775e065b56b011a03ad1b39855e80b3ce95832ac23",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e08080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "fd40dca0571b6b810133be9d51244106e2625baf896fefb46ab542977aac4cdd",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e0a0-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4f7056d10799ce847a3be2b6dbf90cb580bdc913d84bd3bb2330aced1b1182a3",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e0a0-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e0a0-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "da1ee214e072ee8d17f163a587db116c458a6bb9caef35743676394532271142",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e0a0-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "da1ee214e072ee8d17f163a587db116c458a6bb9caef35743676394532271142",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-eda080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e0e9026b1321cd6d825096ce75647baef2335d73ee962fa40cdbf243662e4b29",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-eda080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e0e9026b1321cd6d825096ce75647baef2335d73ee962fa40cdbf243662e4b29",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-eda080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "3e01a0b0b8bf3055f58b9b3a0564048f22d37a6bf625293139e72ab0015abdde",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-eda080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "2c1e5c22e2b0433ad51ea16e156be49ee83917a2e038d6943460b67784b152af",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-edbfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "812ed947a71a803965e559f1ef3049111d97e1aac6247607bcaaafb21d197bd1",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-edbfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "812ed947a71a803965e559f1ef3049111d97e1aac6247607bcaaafb21d197bd1",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-edbfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "460dd4c474232d770dc5776ddb854d7a1edde338785983f6da8b3573bccb9e86",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-edbfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4b35923de66ebfe9fbdae1fc8c17396a83ba88fc1a962f4015e49b22b2c19630",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbe-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "6460dc1f7f319f041a10115fe2fee73c18641baed5d428304e29d3b5d0cbd8fb",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbe-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "6460dc1f7f319f041a10115fe2fee73c18641baed5d428304e29d3b5d0cbd8fb",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbe-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c081f00cfe4c60cb76408c32b29fc37962f30d5ced60887531626da5efe1c6d6",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbe-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c081f00cfe4c60cb76408c32b29fc37962f30d5ced60887531626da5efe1c6d6",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "039bf2720449339e1608d370b44b49e1661ba93bc6e5a125d503ac0f1cb60b62",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "039bf2720449339e1608d370b44b49e1661ba93bc6e5a125d503ac0f1cb60b62",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ee50ed441d19e9e71956d64f0ae50eb7125bc05fdb094f60d875d4ca5187d3df",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efbfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ee50ed441d19e9e71956d64f0ae50eb7125bc05fdb094f60d875d4ca5187d3df",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efb790-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4a5688c44abaadd2050ddf8e87a23d2096e62da16ebfd86a689975a807af698e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efb790-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4a5688c44abaadd2050ddf8e87a23d2096e62da16ebfd86a689975a807af698e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efb790-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ebe95eb1b38aa5e38e9618536f576459912e580a901f172138851c43a19aeb27",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-efb790-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ebe95eb1b38aa5e38e9618536f576459912e580a901f172138851c43a19aeb27",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f0808080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "cb2fd7bb0bd44fcea8647032b5b3a61657a553f5aad3b7a7710955fdb0608a26",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f0808080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "cb2fd7bb0bd44fcea8647032b5b3a61657a553f5aad3b7a7710955fdb0608a26",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f0808080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c5b768bad9ab2f0ad35b492f66e83c55e075eec162af3f1ea1e07b610d999532",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f0808080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d81e7404a689c73b412e96e1c420d74854da4e69a0b00d2a991746701daf3378",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f98-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "a30a46d2b0a040edf429d2c74832e9024f427a77f818649b2997effc3a22380d",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f98-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f98-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e20a812ee4a258c9fab9585d5633f78ba9f91ab6c48c2d49b08eee818ed0c575",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f98-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e20a812ee4a258c9fab9585d5633f78ba9f91ab6c48c2d49b08eee818ed0c575",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "a1df8430dba40af3786b4f933492d817d8fc8451717e618076bc7bfac2edbc6f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "a1df8430dba40af3786b4f933492d817d8fc8451717e618076bc7bfac2edbc6f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d2e1ff2beebfdbdb5369135bd96e438660777a2e2e25f5246cd2a191322d8bda",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d2e1ff2beebfdbdb5369135bd96e438660777a2e2e25f5246cd2a191322d8bda",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f4908080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "17a046760aaecdbfc94531c0b7199a1e64799dd5152cb0a0a554ba48a8ce6371",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f4908080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "17a046760aaecdbfc94531c0b7199a1e64799dd5152cb0a0a554ba48a8ce6371",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f4908080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "32d0bfef2839802a77bb6a39b76c55275cc2c9807aa1b57050b0154f192d4a26",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f4908080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "a805c77ff03b74486fec51351567c366a390f51cd9d43b904546900c2c7c9c1d",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f5808080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "15a886d50ef2e748acfac53123445e7cca6b01d4bed9fdeac8d6508b5448ad2d",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f5808080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "15a886d50ef2e748acfac53123445e7cca6b01d4bed9fdeac8d6508b5448ad2d",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f5808080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c1d9e6c96667a0ee7408535a81b53574e43ea2162e659ac0536a0a39419574eb",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f5808080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "56b8679c7bc0445cf713f76027758b1b209d4a8abfe9585476f1cddfba073a7e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f7bfbfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c0e752076b6b2cecb53631c8630c8d1d05e793d49df93892abd70c88d3fa1b09",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f7bfbfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c0e752076b6b2cecb53631c8630c8d1d05e793d49df93892abd70c88d3fa1b09",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f7bfbfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "b8129eacc0d73c7c49790e58bdffede688a93964e12b503b449ce6a1db28c5aa",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f7bfbfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "0fab50648f8072572346f40d88d5601485fb822736c6234f125b1c8841ed5b2f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f888808080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e888651540eceb1bc17784fd80b6d8d740cfc9026fdde0905a65ec923a351ab9",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f888808080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e888651540eceb1bc17784fd80b6d8d740cfc9026fdde0905a65ec923a351ab9",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f888808080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "6f71592b15b7ec7a938644d94b47815f874a6254d3ec4bcd2b370a21afe0868f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f888808080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "fa397d75bee4236cc32775fbb63bbd2ec3ce9ddb6538523a42753abfd8ccfb2a",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fbbfbfbfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "88736bfa68e5c4f1bd93f17a42787285e46ec015e16b8ecb5b1ba10cc5012c5e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fbbfbfbfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "88736bfa68e5c4f1bd93f17a42787285e46ec015e16b8ecb5b1ba10cc5012c5e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fbbfbfbfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c20bdf205649f4022c6a64df96ad5c5a2283caaa66337ad5d21351cc1f00f512",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fbbfbfbfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "75d464e1fa5cd46d3265c687d2c317bfddf6b063cbd5104d59a3b570dab4c18f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fc8480808080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c77750fe790f8c39fce80c0559e178b5c580e83318c4cf8ff5ea96bcea38c9f6",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fc8480808080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "c77750fe790f8c39fce80c0559e178b5c580e83318c4cf8ff5ea96bcea38c9f6",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fc8480808080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d632c118b7b922c3aaea7e0b0160874e1d835968b59c14c32c5cbf62ef546944",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fc8480808080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "652b01da63e8d2c171502aeda63eb1067a4e1186e426bafda9af2b98b28f937d",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fdbfbfbfbfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "be5e4ae5a06a4e67e49fc81998b2fa05395a482d008cc8fd6142e3c363e426ab",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fdbfbfbfbfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "be5e4ae5a06a4e67e49fc81998b2fa05395a482d008cc8fd6142e3c363e426ab",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fdbfbfbfbfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d79539baa0f6be6cfe7bf4bcd7c4266ba8648d7f24bd937e23c78f8cead626b7",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fdbfbfbfbfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "9ace1828c0b90dc8d2c4545fa4436d973d7f90e71157e1b9cd73c47cd9e11988",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fe808080808080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d4feca7f7458c0a6dbceb87105f445224c92cfb229ac6c6ad3ed56b5b45a936c",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fe808080808080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d4feca7f7458c0a6dbceb87105f445224c92cfb229ac6c6ad3ed56b5b45a936c",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fe808080808080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "3b2b623e82fdfcb8ba80628c15b41658e3962c13abbadfa5cf4e7ef0f3ccff9c",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-fe808080808080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "230ca7c28462cfda6545dd12da198c88ec5e0accac71eb72fd9f7710cd6217be",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff808080808080808080808080-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e70006a7f4267cd19cc592520f1c642c49d3ad471b72041e8a72d78c5bde70da",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff808080808080808080808080-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e70006a7f4267cd19cc592520f1c642c49d3ad471b72041e8a72d78c5bde70da",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff808080808080808080808080-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "81c2549f896d794fdcadfb2b1f71abfc3605851f2d8ee283a0110cbfa7baa294",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff808080808080808080808080-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "345f43faa40b8e5ec86094527f8874de120591245b5aa2ba5712d29e5eb96122",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ef655f284f5379d1af6b6dbf855e5a336c0600a09f7bb0f5d69107719a8d956e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ef655f284f5379d1af6b6dbf855e5a336c0600a09f7bb0f5d69107719a8d956e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ef655f284f5379d1af6b6dbf855e5a336c0600a09f7bb0f5d69107719a8d956e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-ff-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ef655f284f5379d1af6b6dbf855e5a336c0600a09f7bb0f5d69107719a8d956e",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-80-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "011202005bc6db58b486be1f920dd8b611d56ec3e9b7c152c85eac9613f2fd05",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-80-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "011202005bc6db58b486be1f920dd8b611d56ec3e9b7c152c85eac9613f2fd05",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-80-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "011202005bc6db58b486be1f920dd8b611d56ec3e9b7c152c85eac9613f2fd05",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-80-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "011202005bc6db58b486be1f920dd8b611d56ec3e9b7c152c85eac9613f2fd05",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-bfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "de89508da50010d7b3a6c4debbf86c600d99bc45fecc6db1bddc240f00b6c0bb",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-bfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "de89508da50010d7b3a6c4debbf86c600d99bc45fecc6db1bddc240f00b6c0bb",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-bfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "de89508da50010d7b3a6c4debbf86c600d99bc45fecc6db1bddc240f00b6c0bb",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-bfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "7f6a97712f0f954e3ca38f7d863813019079c1a965e273662ab471e702eefc78",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f9880-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f9880-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f9880-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f09f9880-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f3bfbfbf-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "2e59890d5ec39bce5e86c6602ada14b8c2fe76011d319db245703edda80620ba",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f3bfbfbf-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "2e59890d5ec39bce5e86c6602ada14b8c2fe76011d319db245703edda80620ba",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f3bfbfbf-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "eec154ec3208e5368224ee00b99ffe05f446f7ac309997aa1eff1a719876ae56",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f3bfbfbf-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "eec154ec3208e5368224ee00b99ffe05f446f7ac309997aa1eff1a719876ae56",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbe-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "fd003de974b48cf71f0b272756d76876caf34e4ce284c8a5029d15633c9a4fda",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbe-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "fd003de974b48cf71f0b272756d76876caf34e4ce284c8a5029d15633c9a4fda",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbe-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "01c54733b2354c0979e3d1eba31b6b6d4e74bc4b0acedbef60a6e9aae831afb2",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-f48fbfbe-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "01c54733b2354c0979e3d1eba31b6b6d4e74bc4b0acedbef60a6e9aae831afb2",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e90a-mid": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "da40b90ee3f11c817b4021cc7249055f9df6cc6dc21281e533647e1dd7cd6f4f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e90a-end": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "da40b90ee3f11c817b4021cc7249055f9df6cc6dc21281e533647e1dd7cd6f4f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e90a-at1022": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "da40b90ee3f11c817b4021cc7249055f9df6cc6dc21281e533647e1dd7cd6f4f",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-probe-e90a-at1023": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ea6d9da7eeb392c6091517cc50e37f09f58785e45f3465173c6029c6a531d2ea",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-maintainers-first": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "df8666963053387d2b83d9888db92c698acfdd39d227635896731cbda0c36d91",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-maintainers-later": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "8053d2c10b709e54d4a6ba509b4c29bd92e77b44f866c30678e8a3994acb0649",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-mailmap-first": {
+      "exit": 0,
+      "stdout_sha256": "dd1ae8ed76b26e5ebef74d9cd793f34dc1925e24f27a5c0daa1a1f1bf3bfe5b5",
+      "stderr_sha256": "eb58bacb39846a82df8413f86a7ed9128f745f9f06757997d969f5055471d292",
+      "changed": {},
+      "argv": [
+        "-f",
+        "lib/demo/m.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-mailmap-later": {
+      "exit": 0,
+      "stdout_sha256": "dd1ae8ed76b26e5ebef74d9cd793f34dc1925e24f27a5c0daa1a1f1bf3bfe5b5",
+      "stderr_sha256": "1ae300455d72cab32b00fe81207aaf257c20d7f3ff8d10f450dc061bf214c302",
+      "changed": {},
+      "argv": [
+        "-f",
+        "lib/demo/m.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-ignore-first": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "4d1871a0b5fdfc34bc9c2eb1e4e36fe8935ff6d7a2be59a665e50816f5c284b4",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-ignore-later": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "ce907c05bdb79ee151c04db48bf3a5b61757e781a976a778d5233395e00a51c6",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-conf-first": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "362b252541380ca6a2f23e0a13b6f371289c520aecc1822a4064fb541cdecc4f",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-conf-later": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "d840e6dc061dae6a0ef6997f38d0eea856e3f8e57425aefb0a75aa11e66c68a2",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-file-emails-first": {
+      "exit": 0,
+      "stdout_sha256": "bb46148779ea3d55c43dd7d9f247f8f4407c5f43805ba8ade20e14715c948d73",
+      "stderr_sha256": "6020be84f03a31b6acfb320b86e2389ce430fa1ff74919ae784108f20a52047a",
+      "changed": {},
+      "argv": [
+        "--fe",
+        "-f",
+        "kernel/big.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-file-emails-later": {
+      "exit": 0,
+      "stdout_sha256": "bb46148779ea3d55c43dd7d9f247f8f4407c5f43805ba8ade20e14715c948d73",
+      "stderr_sha256": "6020be84f03a31b6acfb320b86e2389ce430fa1ff74919ae784108f20a52047a",
+      "changed": {},
+      "argv": [
+        "--fe",
+        "-f",
+        "kernel/big.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-keywords-in-file-first": {
+      "exit": 0,
+      "stdout_sha256": "5bdb09446c8fa01d424db26d22d9bc5c7426aab403df89ed2bdcd57f26d7e94b",
+      "stderr_sha256": "08b16ee35abd2a7a5d3ba635d70d472827fe8613786805eeb373636d07f867bc",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "kernel/big.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "utf8-keywords-in-file-later": {
+      "exit": 0,
+      "stdout_sha256": "5bdb09446c8fa01d424db26d22d9bc5c7426aab403df89ed2bdcd57f26d7e94b",
+      "stderr_sha256": "08b16ee35abd2a7a5d3ba635d70d472827fe8613786805eeb373636d07f867bc",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "kernel/big.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-scm": {
+      "exit": 0,
+      "stdout_sha256": "2df99e3e06c811ed6e8b1b4ecd3f181ed3a3e21eab2c1eb8a2834235f045a0b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=scm"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-links": {
+      "exit": 0,
+      "stdout_sha256": "7fcca820d780f8f9a3abbed36a6ff3f16155a627d599b500ca5a52ba8cb01424",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=links"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-all-local": {
+      "exit": 0,
+      "stdout_sha256": "20d232655382c95796fbc77fd7b13eb9a5712057d777a93896979c66baba74fe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-no-vcs": {
+      "exit": 0,
+      "stdout_sha256": "dbf8de68e51b4dd92b85350fd24f218fc824eeaeda526750f0737d996d61dcc8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=patterns"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-signers": {
+      "exit": 0,
+      "stdout_sha256": "b42cf5e284e227397669a6fb7d48ef67c8e5ef226eb8376130f24042fc250a20",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "hg-fallback": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-orphan": {
+      "exit": 0,
+      "stdout_sha256": "1d3e8c710511f0f7cbbe6a87585a71226c533c913b252f6a12c4ece88e456b56",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/orphan/o.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "hg-all-signature-types": {
+      "exit": 0,
+      "stdout_sha256": "218172b803488a1a4530b56a9a0a9670a0a68cf5be9ef0b4b4e8a7dfae062796",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--git-all-signature-types",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 5,
+      "seed_sensitive": true
+    },
+    "hg-since": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--hg-since=-1",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-blame": {
+      "exit": 0,
+      "stdout_sha256": "f09af9796f50c9d10689ec281a6ee63e539ed6662012c21692d47cee0d78eebc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-blame",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-blame-signatures": {
+      "exit": 0,
+      "stdout_sha256": "f09af9796f50c9d10689ec281a6ee63e539ed6662012c21692d47cee0d78eebc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-blame",
+        "--git-blame-signatures",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-patch-blame": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "6ad9c8bd924d7414622fe5376b3a9e0f8be86cb66a4d2211300dc326def322f5",
+      "changed": {},
+      "argv": [
+        "--git-blame"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-untracked": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "acb346603b5f12bed312a949c7135ed7a49e3f411012471a7b6748402f350076",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/new.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-untracked-patch": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "041099e4040a2dd1326000d9820b3944dac7b763bfec90a4f5ad6c99ffabab6f",
+      "changed": {},
+      "argv": [
+        "drivers/demo/new.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-self-test-patterns": {
+      "exit": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=patterns"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "hg-interactive": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "96a7363b49c5cfcc594333b5ad47d0439642e211dbfbea13c29b0f99d35890a3",
+      "changed": {},
+      "argv": [
+        "-i",
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "hg-rolestats-off": {
+      "exit": 0,
+      "stdout_sha256": "b8e0d8be630ceb3f0e86aed6d56ce7624962476fd62511da34cdf9e91bccaf5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "--norolestats",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "bad-regex-n-paren": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "a398dbd90675093cd6274b5ca29c86b75b1c44f0c5713049efc53c672833421b",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-n-bracket": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d0be3a99bb6176f05c16b8c8754f37d383930eabd57ad5a3483126e844a56ac9",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-n-quantifier": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "2c9dda2b04a0b3ea9c9f753e8124449c1f546d18da141bc93431b0fc15f6c767",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-n-backref": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "7d35d4808672ed2cdc5f01a3fedfb9060d0e049eb72f60107c0f3bee12f8012b",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-n-posix-class": {
+      "exit": 0,
+      "stdout_sha256": "071ffd4daaa485cd8381f4d3d3f561b904d395481ca99d2805629c2bf6ff5ef6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-n-unicode-prop": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-n-lookbehind": {
+      "exit": 0,
+      "stdout_sha256": "071ffd4daaa485cd8381f4d3d3f561b904d395481ca99d2805629c2bf6ff5ef6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-k-paren": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ff6adc2f6ab8d0c7a8910dca5d2507d6760b8ec041c6743fc1a65fb33f55dd4f",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-k-bracket-self-test": {
+      "exit": 0,
+      "stdout_sha256": "132445318d6a6ecd46ac8a76a5d95f6b4653b18499a9be4fe5927bb34a828c5a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=sections"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-k-x-comment": {
+      "exit": 0,
+      "stdout_sha256": "147b7e24b9c30430685ff175f759ef491bfcad086f02bf5b8439e507c4ab7fff",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-f-bracket": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d8d7dcd76dbf75e7d2ec6200d0eb627045c263f087f13343c42c714ea381bf46",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-f-paren": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ce4674850a7104c1121b91160c7e4a48c75b2ed87bc4a7bdc1b11fa6977f05e9",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-f-brace": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-f-plus": {
+      "exit": 0,
+      "stdout_sha256": "1e723e168010bdf6badad190920444a99bc8bbd22854dd7132f98cb96f58ea0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-x-bracket": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "d8d7dcd76dbf75e7d2ec6200d0eb627045c263f087f13343c42c714ea381bf46",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-f-dollar": {
+      "exit": 0,
+      "stdout_sha256": "1e723e168010bdf6badad190920444a99bc8bbd22854dd7132f98cb96f58ea0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-f-backslash-end": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "c648fb977f81f18b97cbc77fa86f63a180cdb9c3c8d6989acef5892017790b5d",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-k-in-patch": {
+      "exit": 25,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "47aa6e1eeeb78af57d77238c1f3c2099d0741d929c1130585765eae1aff88fc4",
+      "changed": {},
+      "argv": [],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "bad-regex-role": {
+      "exit": 0,
+      "stdout_sha256": "e9850ceab721e3c415fa73e3e823496d6891a2f81fbb0e49508d0392559a0085",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "bad-regex-role-no-dedup": {
+      "exit": 0,
+      "stdout_sha256": "e9850ceab721e3c415fa73e3e823496d6891a2f81fbb0e49508d0392559a0085",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--noremove-duplicates",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "bad-regex-self-test-patterns": {
+      "exit": 2,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e4b3b06054e7a90b8c9e1fa706233adedbb3cd02f2544632d81876c041703e5b",
+      "changed": {},
+      "argv": [
+        "--self-test=patterns"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-metachar-name-plus": {
+      "exit": 0,
+      "stdout_sha256": "14ac7c95a8aac9b3f9ac8f21d9a0fe06174f4057e83b6a5094585f7b4d7d87e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/x+y.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "git-metachar-name-plus-end": {
+      "exit": 0,
+      "stdout_sha256": "14ac7c95a8aac9b3f9ac8f21d9a0fe06174f4057e83b6a5094585f7b4d7d87e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/xy+.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "git-metachar-name-bracket": {
+      "exit": 0,
+      "stdout_sha256": "14ac7c95a8aac9b3f9ac8f21d9a0fe06174f4057e83b6a5094585f7b4d7d87e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/a[b].c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "git-metachar-name-open-bracket": {
+      "exit": 255,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "4c9a67dbf07f6a9d7deef588e7864150cd681d726de9b1c02cfd6b943d564549",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/a[b.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "git-metachar-name-dot": {
+      "exit": 0,
+      "stdout_sha256": "289171ed4ab9bd06d9ea42e5423fcc83fb38e7b558adfacd9c7234af008b9f33",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/a.b.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "unreadable-conf": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e0aee9b9c7a2d1b04ab2f0310a73f8b3355f3431b7aa5160855dd9b10821b4ca",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "unreadable-ignore": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "a4153ac7c5cbdf814c49609828951c36648ce572e43eada01f245a8493c362d5",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "unreadable-maintainers": {
+      "exit": 13,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "59e6446fd8294dbaae907c9537148de94b307bd8f809150872c944363e599293",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "unreadable-mailmap": {
+      "exit": 0,
+      "stdout_sha256": "f537cb685eebab27ea7c8e25764fc8785084abfcf9499451edc91ce9d4c41756",
+      "stderr_sha256": "ca59e020eaf52f745f25862273e63dc23b2372183e43ab17c5d44e1232211a6a",
+      "changed": {},
+      "argv": [
+        "-f",
+        "lib/demo/m.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "unreadable-file-emails": {
+      "exit": 13,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "6a639c0d1509e6078a59503eaab76b6a8d0665b1f4cdfdec08df029c172bd650",
+      "changed": {},
+      "argv": [
+        "--fe",
+        "-f",
+        "kernel/locked.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "unreadable-keywords-in-file": {
+      "exit": 13,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "6a639c0d1509e6078a59503eaab76b6a8d0665b1f4cdfdec08df029c172bd650",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "kernel/locked.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "unreadable-patch": {
+      "exit": 13,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "717ea7f8328082475d03c24af1cde6e72c04d5ad9998c4b0fe2ba67d839b8a16",
+      "changed": {},
+      "argv": [
+        "locked.patch"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "self-test-section-without-mail": {
+      "exit": 0,
+      "stdout_sha256": "0c159d5b8b85e2217134b0766a1e67e0bbce26ec749e81303fcf393adba0429c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test=sections"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "invalid-maintainers-address": {
+      "exit": 0,
+      "stdout_sha256": "aa02a965ac7eb3342285d9700b034dc529e92fe917bac342c826594c38c83ae5",
+      "stderr_sha256": "1ee70c1ce7ea7f687749710051925db183dbe6bbc3f2e09136a95380ee1694ab",
+      "changed": {},
+      "argv": [
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "spelling-email": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--email",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-noemail": {
+      "exit": 25,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "54b0b961000f5262f39f22e2cf7e5093e58339280498c104dd4facd850932a15",
+      "changed": {},
+      "argv": [
+        "--noemail",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-email": {
+      "exit": 25,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "54b0b961000f5262f39f22e2cf7e5093e58339280498c104dd4facd850932a15",
+      "changed": {},
+      "argv": [
+        "--no-email",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git": {
+      "exit": 0,
+      "stdout_sha256": "6a57917d523a9aa32392695b424733a2cf686a10d9b52489a8c6d95e18ba0f40",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "negation-nogit": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nogit",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-git": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-git",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-all-signature-types": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-all-signature-types",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nogit-all-signature-types": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nogit-all-signature-types",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-git-all-signature-types": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-git-all-signature-types",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-blame": {
+      "exit": 0,
+      "stdout_sha256": "a8809d24a745b7b33c11d817709e1761be5c8cfea1ee6a720ca30fb92e7a9d76",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-blame",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nogit-blame": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nogit-blame",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-git-blame": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-git-blame",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-blame-signatures": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-blame-signatures",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nogit-blame-signatures": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nogit-blame-signatures",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-git-blame-signatures": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-git-blame-signatures",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-fallback": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-fallback",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nogit-fallback": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nogit-fallback",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-git-fallback": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-git-fallback",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-chief-penguins": {
+      "exit": 0,
+      "stdout_sha256": "823538b68918ef868ea174f1f965f02e89ec87bf6a2194036e6f41772a60dab8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-chief-penguins",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nogit-chief-penguins": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nogit-chief-penguins",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-git-chief-penguins": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-git-chief-penguins",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-min-signatures": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-min-signatures=1",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-max-maintainers": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-max-maintainers=2",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-min-percent": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-min-percent=10",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-git-since": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--git-since=2-years-ago",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-hg-since": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--hg-since=-730",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-i": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "ecca4c085a5fa461a5f55f7e4f728b6fb400a27641297360bbfa9ae827d08467",
+      "changed": {},
+      "argv": [
+        "-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-interactive": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "ecca4c085a5fa461a5f55f7e4f728b6fb400a27641297360bbfa9ae827d08467",
+      "changed": {},
+      "argv": [
+        "--interactive",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-noi": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--noi",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-i": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-i",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nointeractive": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nointeractive",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-interactive": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-interactive",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-remove-duplicates": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--remove-duplicates",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-noremove-duplicates": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--noremove-duplicates",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-remove-duplicates": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-remove-duplicates",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-mailmap": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--mailmap",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nomailmap": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nomailmap",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-mailmap": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-mailmap",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-m": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-m",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nom": {
+      "exit": 0,
+      "stdout_sha256": "9b2068364afed9ebdbaf3e4e8a9c9f2375ffbca10afc662a93cd42be8c966bc1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nom",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-m": {
+      "exit": 0,
+      "stdout_sha256": "9b2068364afed9ebdbaf3e4e8a9c9f2375ffbca10afc662a93cd42be8c966bc1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-m",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-r": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-r",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nor": {
+      "exit": 0,
+      "stdout_sha256": "a7ab192f4e90077b54fa9082dec3fe841b7282199dd1bec97d865057ac704e01",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nor",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-r": {
+      "exit": 0,
+      "stdout_sha256": "a7ab192f4e90077b54fa9082dec3fe841b7282199dd1bec97d865057ac704e01",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-r",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-n": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-n",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-non": {
+      "exit": 0,
+      "stdout_sha256": "dc8aa3cd28ec66dbff7a4988adbe3a462fd551c3d1968912d6bd6e37e3143600",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--non",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-n": {
+      "exit": 0,
+      "stdout_sha256": "dc8aa3cd28ec66dbff7a4988adbe3a462fd551c3d1968912d6bd6e37e3143600",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-n",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-l": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-l",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nol": {
+      "exit": 0,
+      "stdout_sha256": "70d09227dae7d67bf3f72eb5703f61f4ca38ab8384770d863f12e55ec4870f73",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nol",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-l": {
+      "exit": 0,
+      "stdout_sha256": "70d09227dae7d67bf3f72eb5703f61f4ca38ab8384770d863f12e55ec4870f73",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-l",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-fixes": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--fixes",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nofixes": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nofixes",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-fixes": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-fixes",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-moderated": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--moderated",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nomoderated": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nomoderated",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-moderated": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-moderated",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-s": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-s",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nos": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nos",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-s": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-s",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-multiline": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--multiline",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nomultiline": {
+      "exit": 0,
+      "stdout_sha256": "af6060752383994f3de87ba65810e60a78c360ba22df65fafc426d641ddf774d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nomultiline",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-multiline": {
+      "exit": 0,
+      "stdout_sha256": "af6060752383994f3de87ba65810e60a78c360ba22df65fafc426d641ddf774d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-multiline",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-roles": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--roles",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-noroles": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--noroles",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-roles": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-roles",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-rolestats": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--rolestats",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-norolestats": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--norolestats",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-rolestats": {
+      "exit": 0,
+      "stdout_sha256": "770d45022bc12d97bc122fcbbac72aac85e8fb0499a66db4f258bdc38bbcba13",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-rolestats",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-separator": {
+      "exit": 0,
+      "stdout_sha256": "dbb01741a63bd354cb1ed95c297768ba3a2d7834c6df7a0cec6ffd9f8134d180",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--separator= | ",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-subsystem": {
+      "exit": 0,
+      "stdout_sha256": "b25ea36c5ce911e64550d379d3109aae343d238cfd75545d38b254b951ce5887",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--subsystem",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nosubsystem": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nosubsystem",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-subsystem": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-subsystem",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-status": {
+      "exit": 0,
+      "stdout_sha256": "676bfc577fae7a3868bb20fad934e54bc61863f2ab708597595c6287df4dcf4b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--status",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nostatus": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nostatus",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-status": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-status",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-substatus": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--substatus",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nosubstatus": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nosubstatus",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-substatus": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-substatus",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-scm": {
+      "exit": 0,
+      "stdout_sha256": "17ca3cc45f232e6523d332066ee334120e629ec6838f737cfd7e77eb0c6db56f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--scm",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-noscm": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--noscm",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-scm": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-scm",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-tree": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--tree",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-notree": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--notree",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-tree": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-tree",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-web": {
+      "exit": 0,
+      "stdout_sha256": "8e5c902c0259f36d8143e76e74e1ad170ffeec2f6bca242af1e6a3a033bda090",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--web",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-noweb": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--noweb",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-web": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-web",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-bug": {
+      "exit": 0,
+      "stdout_sha256": "73b6f2cace05b67aac228c4c3678fce2c509fb8c73033d0426cefc921231ef9b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--bug",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nobug": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nobug",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-bug": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-bug",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-letters": {
+      "exit": 0,
+      "stdout_sha256": "87ccbf201b781e6984c9e2ee6ea58c5546bbd17f32aa209915d9144fa93a776b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--letters=MRL",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-pattern-depth": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--pattern-depth=1",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-k": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-k",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-keywords": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--keywords",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nok": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nok",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-k": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-k",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nokeywords": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nokeywords",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-keywords": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-keywords",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-kf": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--kf",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-keywords-in-file": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--keywords-in-file",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nokf": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nokf",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-kf": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-kf",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nokeywords-in-file": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nokeywords-in-file",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-keywords-in-file": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-keywords-in-file",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-sections": {
+      "exit": 0,
+      "stdout_sha256": "32c45197fe56c74d32bd9c59ed07e3fd295ba1d7f7ecdbb423b756d254a1c383",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--sections",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nosections": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nosections",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-sections": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-sections",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-fe": {
+      "exit": 0,
+      "stdout_sha256": "a77f727073a32d79499729a403949b2d411b73e0a932d466e5f29fedd0c2e343",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--fe",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-file-emails": {
+      "exit": 0,
+      "stdout_sha256": "a77f727073a32d79499729a403949b2d411b73e0a932d466e5f29fedd0c2e343",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--file-emails",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nofe": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nofe",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-fe": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-fe",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nofile-emails": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nofile-emails",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-file-emails": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-file-emails",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-f": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-file": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--file",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-find-maintainer-files": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--find-maintainer-files",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-mpath": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--mpath=MAINTAINERS",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-maintainer-path": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--maintainer-path=MAINTAINERS",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-self-test": {
+      "exit": 0,
+      "stdout_sha256": "c38e5aee234ff85b75bac961591ae4f896ee055841fb841461db0f7f31ebc109",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--self-test"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-json": {
+      "exit": 0,
+      "stdout_sha256": "d7215f1d9ca76b973cda69ce61cccb97dbdaf72fa4b76a749e117b5c86ba27b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--json",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-nojson": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--nojson",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "negation-no-json": {
+      "exit": 0,
+      "stdout_sha256": "63171b86850ee071938df0020e451082cf37853cafa097b6323c8dd781614d4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--no-json",
+        "-f",
+        "drivers/demo/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-v": {
+      "exit": 0,
+      "stdout_sha256": "155914e44994e832a796d34efeba4fd7cd0f35b1e0ea2e46e696da8f02ea78d8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--v"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-version": {
+      "exit": 0,
+      "stdout_sha256": "155914e44994e832a796d34efeba4fd7cd0f35b1e0ea2e46e696da8f02ea78d8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--version"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-h": {
+      "exit": 0,
+      "stdout_sha256": "9c43aa900a5d33b72e32c8021c626da6c0bb6eaa2afe9c146ac3200ac1a21946",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--h"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-help": {
+      "exit": 0,
+      "stdout_sha256": "9c43aa900a5d33b72e32c8021c626da6c0bb6eaa2afe9c146ac3200ac1a21946",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--help"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "spelling-usage": {
+      "exit": 0,
+      "stdout_sha256": "9c43aa900a5d33b72e32c8021c626da6c0bb6eaa2afe9c146ac3200ac1a21946",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--usage"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "pinned-sched": {
+      "exit": 0,
+      "stdout_sha256": "c4f8fb87b116121e405331757cafd613be356add2cc4713f71a3b71c58ce9d67",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "kernel/sched/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "pinned-ipcomp": {
+      "exit": 0,
+      "stdout_sha256": "b630d7282c14218e48ac5eecb9a6eaa2b64e42cc1438c43aaa689640514ff491",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "-f",
+        "net/ipv4/ipcomp.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    },
+    "pinned-json": {
+      "exit": 0,
+      "stdout_sha256": "fae5b4b76a85d026b7671ef2492126e0d5eb10ffb858ce7ae20d82615955af52",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--json",
+        "--roles",
+        "-f",
+        "kernel/sched/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "pinned-sections": {
+      "exit": 0,
+      "stdout_sha256": "5692b4bc90eb370ab152880d7414ba6d578f83b1c9befc974945aab009a3917a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--sections",
+        "-f",
+        "kernel/sched/core.c"
+      ],
+      "seed_variants": 1,
+      "seed_sensitive": false
+    },
+    "pinned-all": {
+      "exit": 0,
+      "stdout_sha256": "38c38eaa086b62e6369433673df581ec03fc4047f43bc99f8c8a0a7a13d5b1da",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changed": {},
+      "argv": [
+        "--scm",
+        "--web",
+        "--bug",
+        "--status",
+        "--subsystem",
+        "-f",
+        "net/ipv4/ipcomp.c"
+      ],
+      "seed_variants": 2,
+      "seed_sensitive": true
+    }
+  }
+}
