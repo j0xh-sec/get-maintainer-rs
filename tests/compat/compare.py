@@ -16,6 +16,7 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from dataclasses import dataclass, field
 import difflib
+import errno
 import hashlib
 import json
 import re
@@ -256,11 +257,24 @@ def prepare(root, candidate, case, d, *, seed=0, program=None):
     return env
 
 
+def launching(start):
+    """Call start(), retrying while the program is "text file busy". Each
+    sandbox gets its own copy of the program, and a process forked by another
+    worker thread can still hold that copy open for writing for a moment."""
+    for attempt in range(20):
+        try:
+            return start()
+        except OSError as exc:
+            if exc.errno != errno.ETXTBSY or attempt == 19:
+                raise
+            time.sleep(0.05 * (attempt + 1))
+
+
 def limited_run(argv, case, env, cwd):
     """Run a program that never exits: keep the first stderr_limit bytes of
     stderr, then kill it. Buffered stdout is lost in both programs."""
-    proc = subprocess.Popen(argv, cwd=cwd, env=env, stdin=subprocess.PIPE,
-                            stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    proc = launching(lambda: subprocess.Popen(argv, cwd=cwd, env=env, stdin=subprocess.PIPE,
+                                              stdout=subprocess.DEVNULL, stderr=subprocess.PIPE))
     proc.stdin.write(case.stdin)
     proc.stdin.close()
     err = b""
@@ -301,11 +315,11 @@ def terminal_run(argv, case, env, cwd):
     thread = threading.Thread(target=reader)
     thread.start()
     try:
-        proc = subprocess.run(argv, cwd=cwd, env=env, timeout=case.timeout,
+        proc = launching(lambda: subprocess.run(argv, cwd=cwd, env=env, timeout=case.timeout,
                               stdin=slave if case.tty_in else None,
                               input=None if case.tty_in else case.stdin,
                               stdout=slave if case.tty_out else subprocess.PIPE,
-                              stderr=subprocess.PIPE)
+                              stderr=subprocess.PIPE))
     finally:
         os.close(slave)
         thread.join(timeout=case.timeout)
@@ -328,8 +342,9 @@ def run(root, candidate, case, *, seed=0, parent=None, program=None):
             elif case.tty_in or case.tty_out:
                 result = terminal_run([PROG, *argv], case, env, d)
             else:
-                proc = subprocess.run([PROG, *argv], input=case.stdin, capture_output=True,
-                                      cwd=d, env=env, timeout=case.timeout)
+                proc = launching(lambda: subprocess.run(
+                    [PROG, *argv], input=case.stdin, capture_output=True,
+                    cwd=d, env=env, timeout=case.timeout))
                 result = (proc.returncode, proc.stdout, proc.stderr)
         except subprocess.TimeoutExpired:
             result = (-1, b"", b"timeout")
