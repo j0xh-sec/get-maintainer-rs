@@ -17,7 +17,7 @@ the tool that tells you who to send a patch to.
 ### Install with Cargo
 
 ```sh
-cargo install --locked --git https://github.com/j0xh-sec/get-maintainer-rs
+cargo install --locked get-maintainer-rs
 ```
 
 ### Build from source
